@@ -2,7 +2,7 @@
 
 ## Project info
 
-**URL**: https://lovable.dev/projects/dcaa1365-9512-40c0-becb-da831de5b9a4
+**URL**: [https://lovable.dev/projects/dcaa1365-9512-40c0-becb-da831de5b9a4](https://future-flow-insights.lovable.app)
 
 ## How can I edit this code?
 
